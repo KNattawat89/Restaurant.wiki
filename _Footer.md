@@ -7,7 +7,7 @@ add data about restaurants from google map’s api
 #### REQUEST BODY
 REQUEST BODY
 | Parameter | Type | Description |
-|latitude|String|latitude|
+|latitude|:String:|latitude:|
 |longtitude|String|longtitude|
 |radius|int|radius|
 EXAMPLE
