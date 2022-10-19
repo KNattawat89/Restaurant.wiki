@@ -11,6 +11,7 @@ REQUEST BODY
 |latitude|String|latitude|
 |longtitude|String|longtitude|
 |radius|int|radius|
+
 EXAMPLE
 ```
 {
