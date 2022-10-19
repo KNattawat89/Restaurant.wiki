@@ -21,8 +21,10 @@ name: "COMPUTER"
 #### success
 RESPONSE
 | Parameter | Type | Description |
+|----------|:-------------:|------:|
 |res_id|String|restaurant id|
 |res_name| string |name of the restaurant|
+
 EXAMPLE
 ```
 {
