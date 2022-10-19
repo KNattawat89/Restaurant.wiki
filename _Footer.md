@@ -1,1 +1,1 @@
-# Using for Book's module.
+# Using for restaurant's module.
