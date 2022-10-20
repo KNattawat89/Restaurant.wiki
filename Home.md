@@ -221,7 +221,8 @@ res_id: “ChIJi6C1MxquEmsR9-c-3O48ykI” ,
 user_id: “xxxxxxxxxxxxxxxxxxxxxxxx” ,
 res_name: “Cruise Bar” ,
 date:  “20/10/2022” ,
-status: true}
+status: true
+}
 
 ```
 #### fail
@@ -241,7 +242,8 @@ REQUEST BODY
 
 EXAMPLE
 ```
-{ user_id: “1231aidjdaoi2123” ,
+{ 
+user_id: “1231aidjdaoi2123” ,
 favorite_res_id: “ChIJi6C1MxquEmsR9-c-3O48ykI”
 }
 ```
@@ -254,7 +256,8 @@ RESPONSE
 
 EXAMPLE
 ```
-{ user_id: “1231232wehfewf” ,
+{ 
+user_id: “1231232wehfewf” ,
 favorite_res_id: “ChIJi6C1MxquEmsR9-c-3O48ykI”}
 
 ```
@@ -294,14 +297,15 @@ RESPONSE
 
 EXAMPLE
 ```
-{ res_id : “ijinsi282ncn82jcmkzmc91pzla”,
-  Review_ID :56899,
-  user_ID :”adth75ufvk74okkm”,
-  reviewdate : “2022-10-19 20:20:31.407718 ”,
-  reviewtext : “This restaurant is very great.”,
-  reviewimage :”01010101001010101”,
-  amountlike :14998,
-  amount_rate : 5
+{ 
+res_id : “ijinsi282ncn82jcmkzmc91pzla”,
+Review_ID :56899,
+user_ID :”adth75ufvk74okkm”,
+reviewdate : “2022-10-19 20:20:31.407718 ”,
+reviewtext : “This restaurant is very great.”,
+reviewimage :”01010101001010101”,
+amountlike :14998,
+amount_rate : 5
 }
 ```
 #### fail
