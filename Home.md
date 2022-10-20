@@ -325,6 +325,7 @@ RESPONSE
 | img_link | String[] | Images of the restaurant |
 | open_now | boolean | Is the restaurant open|
 | vicinty | String| places that are near a restaurant |
+
 EXAMPLE
 ```
 res_id: “sfasfsfe12312efasd,
@@ -347,6 +348,7 @@ REQUEST BODY
 |----------|:-------------:|------:|
 | res_id | String| restaurant id |
 | user_id | String| user id |
+
 EXAMPLE
 ```
 res_id: “adjaidj21312312”,
@@ -358,6 +360,7 @@ RESPONSE
 |----------|:-------------:|------:|
 | res_id | String| restaurant id |
 | user_id | String| user id |
+
 EXAMPLE
 ```
 res_id: “adadada341234213”,
