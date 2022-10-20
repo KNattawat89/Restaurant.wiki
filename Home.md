@@ -121,9 +121,7 @@ open_now: true,
 Link_website: “https://Nao.Nait.com”,
 vicinty: “48 Pirrama Road, Pyrmont”,
 Link: “https://maps.google.com/?cid=10281119596374313554”,
-img_link: [
-“https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI”,
-              ]
+img_link: [“https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI”]
 }
 ```
 #### fail
