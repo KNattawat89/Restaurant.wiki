@@ -37,3 +37,336 @@ user_id: “12asfsef324123”
 #### fail
 `400 ` ( Create restaurant failed )
 ***
+
+### Nope restaurant
+  don’t like that restaurant. update status relationship between user and restaurant
+#### URL
+`POST /nope`
+#### REQUEST BODY
+REQUEST BODY
+| Parameter | Type | Description |
+|----------|:-------------:|------:|
+| res_id| String| restaurant_id |
+| user_id| String| user_id|
+| like| Boolean| like or nope|
+EXAMPLE
+```
+{
+res_id : “ChIJi6C1MxquEmsR9-c-3O48ykI”,
+user_id: “12asfsef324123”,
+like: false
+}
+```
+#### success
+RESPONSE
+| Parameter | Type | Description |
+|----------|:-------------:|------:|
+| res_id| String| restaurant_id |
+| user_id| String| user_id|
+| like| Boolean| like or nope|
+EXAMPLE
+```
+{
+res_id : “ChIJi6C1MxquEmsR9-c-3O48ykI”,
+user_id: “12asfsef324123”,
+like: false
+}
+```
+#### fail
+400 ( not found user or restaurant)
+***
+
+### Show detail
+ Retrieve the restaurant’s data using the restaurant’s id.
+#### URL
+      ‘GET /detail’
+#### REQUEST BODY
+REQUEST BODY
+| Parameter | Type | Description |
+|----------|:-------------:|------:|
+| res_id| String| restaurant_id |
+
+EXAMPLE
+```
+{
+res_id : “ChIJi6C1MxquEmsR9-c-3O48ykI”
+}
+```
+#### success
+RESPONSE
+| Parameter | Type | Description |
+|----------|:-------------:|------:|
+| res_id| String| restaurant_id |
+| res_name| String| name of the restaurant|
+| open| datetime|Restaurant opening hours|
+| close| datetime|Restaurant closing hours|
+| phone_number| String|Restaurant’s phone number|
+| open_now| boolean|The Restaurant that open or not|
+| Link_website| String| Restaurant’s website|
+| vicinity| String| places that are near this restaurant|
+| Link| String| Link for going to restaurant in Google Map|
+| img_link| String| Link of restaurant’s image|
+
+EXAMPLE
+```
+{
+res_id: “ChIJi6C1MxquEmsR9-c-3O48ykI” ,
+res_name: “Cruise Bar” ,
+open:  “0800” ,
+close: “1700” ,
+phone_number: “(02) 9374 4000”,
+open_now: true,
+Link_website: “https://Nao.Nait.com”,
+vicinty: “48 Pirrama Road, Pyrmont”,
+Link: “https://maps.google.com/?cid=10281119596374313554”,
+img_link: [
+“https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI”,
+              ]
+}
+```
+#### fail
+‘400‘ ( detail not found )
+***
+
+### Show history
+add data about restaurant from google map’s api
+#### URL
+`GET /history `
+#### REQUEST BODY
+REQUEST BODY
+| Parameter | Type | Description |
+|----------|:-------------:|------:|
+| res_id| String| restaurant_id |
+| user_id| String| user_id|
+EXAMPLE
+```
+{
+res_id : “ChIJi6C1MxquEmsR9-c-3O48ykI”,
+user_id: “12asfsef324123”
+}
+```
+#### success
+RESPONSE
+| Parameter | Type | Description |
+|----------|:-------------:|------:|
+| res_id| String| restaurant_id |
+| user_id| String| user_id|
+| res_name| String| name of the restaurant|
+| date| datetime| viewed day and time|
+| img_link| String| A Image of the restaurant|
+| status| Boolean| Liked or not|
+
+EXAMPLE
+```
+{ res_id: “ChIJi6C1MxquEmsR9-c-3O48ykI” ,
+user_id: “xxxxxxxxxxxxxxxxxxxxxxxx” ,
+res_name: “Cruise Bar” ,
+date:  “2022-10-19 20:20:31.407718 ” ,
+img_link: ““https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI”,
+ ”,
+status: true}
+```
+#### fail
+`400 `( history not found )
+***
+
+### Add history
+add data about restaurant from google map’s api
+#### URL
+`Post /addhistory`
+#### REQUEST BODY
+REQUEST BODY
+| Parameter | Type | Description |
+|----------|:-------------:|------:|
+| res_id| String| restaurant_id |
+| user_id| String| user_id|
+| res_name| String| name of the restaurant|
+| date| datetime| viewed day and time|
+| img_link| String| A Image of the restaurant|
+| status| Boolean| Liked or not|
+
+
+
+EXAMPLE
+```
+{ res_id: “ChIJi6C1MxquEmsR9-c-3O48ykI” ,
+user_id: “xxxxxxxxxxxxxxxxxxxxxxxx” ,
+res_name: “Cruise Bar” ,
+date:  “2022-10-19 20:20:31.407718 ” ,
+img_link: “https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI,
+ ”,
+status: true}
+```
+#### success
+RESPONSE
+| Parameter | Type | Description |
+|----------|:-------------:|------:|
+| res_id| String| restaurant_id |
+| user_id| String| user_id|
+| res_name| String| name of the restaurant|
+| date| datetime| viewed day and time|
+| status| Boolean| Liked or not|
+
+EXAMPLE
+```
+{ res_id: “ChIJi6C1MxquEmsR9-c-3O48ykI” ,
+user_id: “xxxxxxxxxxxxxxxxxxxxxxxx” ,
+res_name: “Cruise Bar” ,
+date:  “ 20/10/2022” ,
+status: “true”}
+
+```
+#### fail
+`400 ` ( Add history fail )
+***
+
+### Add favorite restaurant
+add data about restaurant from google map’s api
+#### URL
+`Post  /add_favorite`
+#### REQUEST BODY
+REQUEST BODY
+| Parameter | Type | Description |
+|----------|:-------------:|------:|
+| user_id| String| user_id|
+| favorite_res_id| String| restaurantId that been added|
+
+EXAMPLE
+```
+{ user_id: “1231aidjdaoi2123” ,
+favorite_res_id: “ChIJi6C1MxquEmsR9-c-3O48ykI”}
+```
+#### success
+RESPONSE
+| Parameter | Type | Description |
+|----------|:-------------:|------:|
+| user_id| String| user_id|
+| favorite_res_id| String| restaurantId that been added|
+
+EXAMPLE
+```
+{ user_id: “1231232wehfewf” ,
+favorite_res_id: “ChIJi6C1MxquEmsR9-c-3O48ykI”}
+
+```
+#### fail
+`400 ` ( Add favorite fail )
+***
+
+### Show restaurant’s review
+add data about restaurant from google map’s api
+#### URL
+`Get  /review`
+#### REQUEST BODY
+REQUEST BODY
+| Parameter | Type | Description |
+|----------|:-------------:|------:|
+| res_id| String| restaurantId id|
+
+EXAMPLE
+```
+```
+#### success
+RESPONSE
+| Parameter | Type | Description |
+|----------|:-------------:|------:|
+| res_id| String| restaurant id|
+| Review_ID| int| review id|
+| image| bytea| image|
+| reviewdate| datetime| date of the review|
+| reviewtext| String| what user said to that restaurant|
+| reviewimage| bytea| show images of foods  or something else |
+| amountlike | int| amount like of that review|
+| amount_rate| int | show how many points user give to restaurant|
+
+
+EXAMPLE
+```
+{ res_id : “ijinsi282ncn82jcmkzmc91pzla”,
+  Review_ID :56899,
+  user_ID :”adth75ufvk74okkm”,
+  reviewdate : “2022-10-19 20:20:31.407718 ”,
+  reviewtext : “This restaurant is very great.”,
+  reviewimage :”01010101001010101”,
+  amountlike :14998,
+  amount_rate : 5
+}
+```
+#### fail
+`400 ` ( review not found )
+***
+
+### Show restaurant
+add data about restaurant from google map’s api
+#### URL
+`Get /`
+#### REQUEST BODY
+REQUEST BODY
+| Parameter | Type | Description |
+|----------|:-------------:|------:|
+| latitude | String| user’s latitude |
+| longtitude | String| user’s longtitude |
+| radius| int | radius |
+
+EXAMPLE
+```
+latitude: ​​-33.85739847010727,
+longtitude: 151.2112436298927,
+radius: 1500
+```
+#### success
+RESPONSE
+| Parameter | Type | Description |
+|----------|:-------------:|------:|
+| res_id| String| restaurant id|
+| res_name | String | restaurant name |
+| img_link | String[] | Images of the restaurant |
+| open_now | boolean | Is the restaurant open|
+| vicinty | String| places that are near a restaurant |
+EXAMPLE
+```
+res_id: “sfasfsfe12312efasd,
+res_name: kitchen chief’s,
+img_link: [ “https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI”,
+“https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI”
+ ]
+```
+#### fail
+`400 ` ( Not found that restaurant )
+***
+
+### Delete favorite restaurant
+add data about restaurant from google map’s api
+#### URL
+`Delete /delete_res /`
+#### REQUEST BODY
+REQUEST BODY
+| Parameter | Type | Description |
+|----------|:-------------:|------:|
+| res_id | String| restaurant id |
+| user_id | String| user id |
+EXAMPLE
+```
+res_id: “adjaidj21312312”,
+user_id: “asdasd1234243”
+```
+#### success
+RESPONSE
+| Parameter | Type | Description |
+|----------|:-------------:|------:|
+| res_id | String| restaurant id |
+| user_id | String| user id |
+EXAMPLE
+```
+res_id: “adadada341234213”,
+user_id: “asdadaqwd324234”,
+```
+#### fail
+`400 ` ( Not found that restaurant )
+***
+
+
+
+
+
+
