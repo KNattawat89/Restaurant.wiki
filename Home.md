@@ -73,7 +73,7 @@ like: false
 }
 ```
 #### fail
-400 ( not found user or restaurant)
+`400 ` ( not found user or restaurant)
 ***
 
 ### Show detail
