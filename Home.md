@@ -236,7 +236,8 @@ REQUEST BODY
 EXAMPLE
 ```
 { user_id: “1231aidjdaoi2123” ,
-favorite_res_id: “ChIJi6C1MxquEmsR9-c-3O48ykI”}
+favorite_res_id: “ChIJi6C1MxquEmsR9-c-3O48ykI”
+}
 ```
 #### success
 RESPONSE
@@ -267,7 +268,8 @@ REQUEST BODY
 
 EXAMPLE
 ```
- res_id : “ChIJi6C1MxquEmsR9-c-3O48ykI”
+{
+ res_id : “ChIJi6C1MxquEmsR9-c-3O48ykI”}
 ```
 #### success
 RESPONSE
@@ -292,8 +294,7 @@ EXAMPLE
   reviewtext : “This restaurant is very great.”,
   reviewimage :”01010101001010101”,
   amountlike :14998,
-  amount_rate : 5
-}
+  amount_rate : 5}
 ```
 #### fail
 `400 ` ( review not found )
@@ -313,9 +314,10 @@ REQUEST BODY
 
 EXAMPLE
 ```
+{
 latitude: ​​-33.85739847010727,
 longtitude: 151.2112436298927,
-radius: 1500
+radius: 1500}
 ```
 #### success
 RESPONSE
@@ -329,11 +331,12 @@ RESPONSE
 
 EXAMPLE
 ```
+{
 res_id: “sfasfsfe12312efasd,
 res_name: kitchen chief’s,
 img_link: [ “https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI”,
 “https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI”
- ]
+ ]}
 ```
 #### fail
 `400 ` ( Not found that restaurant )
@@ -352,8 +355,9 @@ REQUEST BODY
 
 EXAMPLE
 ```
+{
 res_id: “adjaidj21312312”,
-user_id: “asdasd1234243”
+user_id: “asdasd1234243”}
 ```
 #### success
 RESPONSE
@@ -364,8 +368,9 @@ RESPONSE
 
 EXAMPLE
 ```
+{
 res_id: “adadada341234213”,
-user_id: “asdadaqwd324234”,
+user_id: “asdadaqwd324234”}
 ```
 #### fail
 `400 ` ( Not found that restaurant )
