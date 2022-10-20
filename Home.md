@@ -65,6 +65,7 @@ RESPONSE
 | res_id| String| restaurant_id |
 | user_id| String| user_id|
 | like| Boolean| like or nope|
+
 EXAMPLE
 ```
 {
