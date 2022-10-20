@@ -106,7 +106,7 @@ RESPONSE
 | Link_website| String| Restaurant’s website|
 | vicinity| String| places that are near this restaurant|
 | Link| String| Link for going to restaurant in Google Map|
-| img_link| String| Link of restaurant’s image|
+| img_link| String[]| Link of restaurant’s image|
 
 EXAMPLE
 ```
@@ -164,8 +164,8 @@ EXAMPLE
 user_id: “xxxxxxxxxxxxxxxxxxxxxxxx” ,
 res_name: “Cruise Bar” ,
 date:  “2022-10-19 20:20:31.407718 ” ,
-img_link: ““https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI”,
- ”,
+img_link: “https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI”
+ ,
 status: true}
 ```
 #### fail
@@ -195,7 +195,7 @@ EXAMPLE
 user_id: “xxxxxxxxxxxxxxxxxxxxxxxx” ,
 res_name: “Cruise Bar” ,
 date:  “2022-10-19 20:20:31.407718 ” ,
-img_link: “https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI,
+img_link: “https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI
  ”,
 status: true}
 ```
@@ -214,8 +214,8 @@ EXAMPLE
 { res_id: “ChIJi6C1MxquEmsR9-c-3O48ykI” ,
 user_id: “xxxxxxxxxxxxxxxxxxxxxxxx” ,
 res_name: “Cruise Bar” ,
-date:  “ 20/10/2022” ,
-status: “true”}
+date:  “20/10/2022” ,
+status: true}
 
 ```
 #### fail
@@ -267,6 +267,7 @@ REQUEST BODY
 
 EXAMPLE
 ```
+ res_id : “ChIJi6C1MxquEmsR9-c-3O48ykI”
 ```
 #### success
 RESPONSE
