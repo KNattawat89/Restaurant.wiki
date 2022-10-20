@@ -1,1 +1,1 @@
-มีไว้ทำไม
+me wai tum mai
