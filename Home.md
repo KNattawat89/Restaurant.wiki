@@ -138,7 +138,6 @@ REQUEST BODY
 |----------|:-------------:|------:|
 | res_id| String| restaurant_id |
 | user_id| String| user_id|
-
 EXAMPLE
 ```
 {
@@ -159,18 +158,26 @@ RESPONSE
 
 EXAMPLE
 ```
-{ 
-res_id: “ChIJi6C1MxquEmsR9-c-3O48ykI” ,
+{ [ {res_id: “ChIJi6C1MxquEmsR9-c-3O48ykI” ,
 user_id: “xxxxxxxxxxxxxxxxxxxxxxxx” ,
 res_name: “Cruise Bar” ,
 date:  “2022-10-19 20:20:31.407718 ” ,
-img_link: “https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI”,
-status: true
-}
+img_link: ““https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI”,
+ ”,
+status: true},
+{res_id: “ChIJi6C1MxquEmsR9-c-3O48ykI” ,
+user_id: “xxxxxxxxxxxxxxxxxxxxxxxx” ,
+res_name: “Cruise Bar” ,
+date:  “2022-10-19 20:20:31.407718 ” ,
+img_link: ““https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI”,
+ ”,
+status: true}
+ ]}
 ```
 #### fail
 `400 `( history not found )
 ***
+
 
 ### Add history
 add data about restaurant from google map’s api
@@ -262,6 +269,116 @@ favorite_res_id: “ChIJi6C1MxquEmsR9-c-3O48ykI”
 `400 ` ( Add favorite fail )
 ***
 
+### Show favorite restaurant
+Show favorite restaurant list
+
+#### URL
+
+Get /favorite
+#### REQUEST BODY
+REQUEST BODY
+| Parameter | Type | Description |
+|----------|:-------------:|------:|
+|user_id| String| user id|
+
+EXAMPLE
+```
+{ user_id: “ifnjnf28ci9nfa820zjxl” }
+```
+#### success
+RESPONSE
+| Parameter | Type | Description |
+|----------|:-------------:|------:|
+| name| String| name of restaurant|
+|res_id| String| restaurant id|
+|open| datetime| open time of restaurant|
+|close| datetime| close time of restaurant|
+|open_now| boolean| restaurant that open or not|
+|phone_number| String| phone number of restaurant|
+|Link_website| String| website|
+|Link_img| String| image link|
+
+EXAMPLE
+```
+{ [
+    { name: “Kitchen chief’s”,
+    res_id: “qwewsfd342424”,
+    open: “1800”,
+    close: “2300”,
+    open_now: true,
+    phone_number: “(02) 9374 4000”,
+    Link_website: “https://nao.nait.com/”,
+    Link_img: “https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI”
+   },
+      { name: “Kitchen chief’s”,
+    res_id: “qwewsfd342424”,
+    open: “1800”,
+    close: “2300”,
+    open_now: true,
+    phone_number: “(02) 9374 4000”,
+    Link_website: “https://nao.nait.com/”,
+    Link_img: “https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI”
+   }
+]}
+
+```
+#### fail
+`400 ` ( Add favorite fail )
+***
+
+### Search restaurant
+get information about restaurant that user want to see
+#### URL
+`Post /search`
+#### REQUEST BODY
+REQUEST BODY
+| Parameter | Type | Description |
+|----------|:-------------:|------:|
+| res_name | String| restaurant name |
+
+EXAMPLE
+```
+{
+ res_name: “chitchom”
+}
+```
+#### success
+RESPONSE
+| Parameter | Type | Description |
+|----------|:-------------:|------:|
+| res_name | String| restaurant name |
+| res_id | String | restaurant id |
+| open | datetime| open time of restaurant |
+| close | datetime| close time of restaurant|
+| phone_number | String| phone number of this restaurant |
+| vicinty | String | places that are near this restaurant |
+
+EXAMPLE
+```
+{ [ {
+res_name: “ChitChom”,
+res_id: “12312dfxvszfs”,
+open: “0700”,
+close: “1800”,
+phone_number: “(02) 9374 4000”,
+vicinity: “48 Pirrama Road, Pyrmont”
+ },
+ {
+res_name: “ChitChom”,
+res_id: “12312dfxvszfs”,
+open: “0700”,
+close: “1800”,
+phone_number: “(02) 9374 4000”,
+vicinity: “48 Pirrama Road, Pyrmont”
+ }
+]
+}
+```
+#### fail
+`400 ` ( Not found that restaurant )
+***
+
+
 ### Show restaurant’s review
 add data about restaurant from google map’s api
 #### URL
@@ -274,9 +391,6 @@ REQUEST BODY
 
 EXAMPLE
 ```
-{
- res_id : “ChIJi6C1MxquEmsR9-c-3O48ykI”
-}
 ```
 #### success
 RESPONSE
@@ -294,20 +408,32 @@ RESPONSE
 
 EXAMPLE
 ```
-{ 
-res_id : “ijinsi282ncn82jcmkzmc91pzla”,
-Review_ID :56899,
-user_ID :”adth75ufvk74okkm”,
-reviewdate : “2022-10-19 20:20:31.407718 ”,
-reviewtext : “This restaurant is very great.”,
-reviewimage :”01010101001010101”,
-amountlike :14998,
-amount_rate : 5
+{ [  {res_id : “ijinsi282ncn82jcmkzmc91pzla”,
+  Review_ID :56899,
+  user_ID :”adth75ufvk74okkm”,
+  reviewdate : “2022-10-19 20:20:31.407718 ”,
+  reviewtext : “This restaurant is very great.”,
+  reviewimage :”01010101001010101”,
+  amountlike :14998,
+  amount_rate : 5 
+  },
+{res_id : “ijinsi282ncn82jcmkzmc91pzla”,
+  Review_ID :56899,
+  user_ID :”adth75ufvk74okkm”,
+  reviewdate : “2022-10-19 20:20:31.407718 ”,
+  reviewtext : “This restaurant is very great.”,
+  reviewimage :”01010101001010101”,
+  amountlike :14998,
+  amount_rate : 5 
+  }
+
+]
 }
 ```
 #### fail
 `400 ` ( review not found )
 ***
+
 
 ### Show restaurant
 add data about restaurant from google map’s api
