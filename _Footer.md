@@ -1,33 +1,61 @@
-# Using for Restaurant’smodule.
-**this path goes under /restaurant/*****
-### Like and search restaurant
-add data about restaurant from google map’s api
-#### URL
-`POST /res`
-#### REQUEST BODY
+\# Using for Book's module.
+
+\*\*this path goes under /book/\*\*\*\*\*
+
+\### add type of books
+
+create the type of book
+
+\#### URL
+
+\`POST /type\`
+
+\#### REQUEST BODY
+
 REQUEST BODY
+
 | Parameter | Type | Description |
-|res_id|String|latitude|
-|user_|String|latitude|
-|longtitude|String|longtitude|
-|radius|int|radius|
+
+|----------|:-------------:|------:|
+
+| name | string | name of book's type |
+
 EXAMPLE
-```
+
+\`\`\`
+
 {
+
 name: "COMPUTER"
+
 }
-```
-#### success
+
+\`\`\`
+
+\#### success
+
 RESPONSE
+
 | Parameter | Type | Description |
-|res_id|String|restaurant id|
-|res_name| string |name of the restaurant|
+
+|----------|:-------------:|------:|
+
+| type | string | book's type |
+
 EXAMPLE
-```
+
+\`\`\`
+
 {
+
 type : "Computer"
+
 }
-```
-#### fail
-`400 ` ( Create restaurant failed )
-***
+
+\`\`\`
+
+\#### fail
+
+\`500 \` ( Create type failed )
+
+\*\*\*
