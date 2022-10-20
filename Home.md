@@ -17,7 +17,7 @@ EXAMPLE
 {
 res_id : “ChIJi6C1MxquEmsR9-c-3O48ykI”,
 user_id: “12asfsef324123”,
-like: “true”
+like: true
 }
 ```
 #### success
