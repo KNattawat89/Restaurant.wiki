@@ -81,7 +81,7 @@ like: false
 ### Show detail
  Retrieve the restaurant’s data using the restaurant’s id.
 #### URL
-      ‘GET /detail’
+`GET /detail`
 #### REQUEST BODY
 REQUEST BODY
 | Parameter | Type | Description |
@@ -166,8 +166,7 @@ res_id: “ChIJi6C1MxquEmsR9-c-3O48ykI” ,
 user_id: “xxxxxxxxxxxxxxxxxxxxxxxx” ,
 res_name: “Cruise Bar” ,
 date:  “2022-10-19 20:20:31.407718 ” ,
-img_link: “https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI”
- ,
+img_link: “https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI”,
 status: true
 }
 ```
@@ -199,8 +198,7 @@ res_id: “ChIJi6C1MxquEmsR9-c-3O48ykI” ,
 user_id: “xxxxxxxxxxxxxxxxxxxxxxxx” ,
 res_name: “Cruise Bar” ,
 date:  “2022-10-19 20:20:31.407718 ” ,
-img_link: “https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI
- ”,
+img_link: “https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI”,
 status: true
 }
 ```
@@ -258,7 +256,8 @@ EXAMPLE
 ```
 { 
 user_id: “1231232wehfewf” ,
-favorite_res_id: “ChIJi6C1MxquEmsR9-c-3O48ykI”}
+favorite_res_id: “ChIJi6C1MxquEmsR9-c-3O48ykI”
+}
 
 ```
 #### fail
@@ -348,8 +347,7 @@ EXAMPLE
 res_id: “sfasfsfe12312efasd,
 res_name: kitchen chief’s,
 img_link: [ “https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI”,
-“https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI”
- ]
+“https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI”]
 }
 ```
 #### fail
