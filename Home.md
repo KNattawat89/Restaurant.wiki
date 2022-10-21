@@ -91,7 +91,7 @@ img_link: [“https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&phot
 ***
 
 ### Show history
-add data about restaurant from google map’s api
+Show history list that user have been viewed a restaurant
 #### URL
 `GET /history `
 #### REQUEST BODY
@@ -141,7 +141,7 @@ status: true}
 
 
 ### Add history
-add data about restaurant from google map’s api
+add data about restaurant from google map’s api and add the status that user have been liked or not
 #### URL
 `Post /addhistory`
 #### REQUEST BODY
@@ -194,7 +194,7 @@ status: true
 ***
 
 ### Add favorite restaurant
-add data about restaurant from google map’s api
+add data when user would like to add a restaurant to favorite list
 #### URL
 `Post  /add_favorite`
 #### REQUEST BODY
@@ -290,7 +290,7 @@ EXAMPLE
 ### Search restaurant
 get information about restaurant that user want to see
 #### URL
-`Post /search`
+`GET /search`
 #### REQUEST BODY
 REQUEST BODY
 | Parameter | Type | Description |
@@ -341,7 +341,7 @@ vicinity: “48 Pirrama Road, Pyrmont”
 
 
 ### Show restaurant’s review
-add data about restaurant from google map’s api
+Show the restaurant's review
 #### URL
 `Get  /review`
 #### REQUEST BODY
@@ -400,7 +400,7 @@ EXAMPLE
 
 
 ### Show restaurant
-add data about restaurant from google map’s api
+Show data about restaurant from google map’s api
 #### URL
 `Get /`
 #### REQUEST BODY
@@ -445,7 +445,7 @@ vicinty: "Kmutt Prachauthit 47"
 ***
 
 ### Delete favorite restaurant
-add data about restaurant from google map’s api
+Delete the restaurant that user want to delete in favorite list
 #### URL
 `Delete /delete_res`
 #### REQUEST BODY
