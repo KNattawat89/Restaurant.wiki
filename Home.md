@@ -182,9 +182,9 @@ EXAMPLE
 ```
 { 
 res_id: “ChIJi6C1MxquEmsR9-c-3O48ykI” ,
-user_id: “xxxxxxxxxxxxxxxxxxxxxxxx” ,
+user_id: “46545uyfffyu” ,
 res_name: “Cruise Bar” ,
-date:  “20/10/2022” ,
+date:  “2022-10-19 20:20:31.407718” ,
 status: true
 }
 
