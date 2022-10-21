@@ -26,12 +26,14 @@ RESPONSE
 |----------|:-------------:|------:|
 | res_id| String| restaurant_id |
 | user_id| String| user_id|
+| like| Boolean| like or not|
 
 EXAMPLE
 ```
 {
 res_id : “ChIJi6C1MxquEmsR9-c-3O48ykI”,
-user_id: “12asfsef324123”
+user_id: “12asfsef324123”,
+like: true
 }
 ```
 #### fail
