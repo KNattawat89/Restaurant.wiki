@@ -1,6 +1,6 @@
 # Using for restaurant’s module.
 **this path goes under /restaurant /*****
-### Like and search restuarant
+### After Like and search restuarant
 add data about restaurant from google map’s api
 #### URL
 `POST /res`
