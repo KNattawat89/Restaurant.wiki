@@ -350,6 +350,9 @@ REQUEST BODY
 
 EXAMPLE
 ```
+{
+  res_id: "Csgfagfa13123"
+}
 ```
 #### success
 RESPONSE
