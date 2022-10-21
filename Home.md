@@ -38,46 +38,6 @@ user_id: “12asfsef324123”
 `400 ` ( Create restaurant failed )
 ***
 
-### Nope restaurant
-  don’t like that restaurant. update status relationship between user and restaurant
-#### URL
-`POST /nope`
-#### REQUEST BODY
-REQUEST BODY
-| Parameter | Type | Description |
-|----------|:-------------:|------:|
-| res_id| String| restaurant_id |
-| user_id| String| user_id|
-| like| Boolean| like or nope|
-
-EXAMPLE
-```
-{
-res_id : “ChIJi6C1MxquEmsR9-c-3O48ykI”,
-user_id: “12asfsef324123”,
-like: false
-}
-```
-#### success
-RESPONSE
-| Parameter | Type | Description |
-|----------|:-------------:|------:|
-| res_id| String| restaurant_id |
-| user_id| String| user_id|
-| like| Boolean| like or nope|
-
-EXAMPLE
-```
-{
-res_id : “ChIJi6C1MxquEmsR9-c-3O48ykI”,
-user_id: “12asfsef324123”,
-like: false
-}
-```
-#### fail
-`400 ` ( not found user or restaurant)
-***
-
 ### Show detail
  Retrieve the restaurant’s data using the restaurant’s id.
 #### URL
@@ -136,8 +96,8 @@ add data about restaurant from google map’s api
 REQUEST BODY
 | Parameter | Type | Description |
 |----------|:-------------:|------:|
-| res_id| String| restaurant_id |
 | user_id| String| user_id|
+
 EXAMPLE
 ```
 {
@@ -159,14 +119,14 @@ RESPONSE
 EXAMPLE
 ```
 { [ {res_id: “ChIJi6C1MxquEmsR9-c-3O48ykI” ,
-user_id: “xxxxxxxxxxxxxxxxxxxxxxxx” ,
+user_id: “3123123wefefew” ,
 res_name: “Cruise Bar” ,
 date:  “2022-10-19 20:20:31.407718 ” ,
 img_link: ““https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI”,
  ”,
 status: true},
 {res_id: “ChIJi6C1MxquEmsR9-c-3O48ykI” ,
-user_id: “xxxxxxxxxxxxxxxxxxxxxxxx” ,
+user_id: “efwefdawefd13” ,
 res_name: “Cruise Bar” ,
 date:  “2022-10-19 20:20:31.407718 ” ,
 img_link: ““https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI”,
@@ -200,7 +160,7 @@ EXAMPLE
 ```
 { 
 res_id: “ChIJi6C1MxquEmsR9-c-3O48ykI” ,
-user_id: “xxxxxxxxxxxxxxxxxxxxxxxx” ,
+user_id: “46545uyfffyu” ,
 res_name: “Cruise Bar” ,
 date:  “2022-10-19 20:20:31.407718 ” ,
 img_link: “https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI”,
@@ -471,7 +431,9 @@ EXAMPLE
 res_id: “sfasfsfe12312efasd,
 res_name: kitchen chief’s,
 img_link: [ “https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI”,
-“https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI”]
+“https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photo_reference=Aap_uEBVsYnNcrpRixtrlHBztigZh70CwYkNWZzQnqJ39SjeBo_wvgKf-kXc6tgaMLBdQrRKmxmSKjOezoZrv-sHKVbTX0OI48HBqYYVnQiZQ-WGeuQDsLEPwX7LaVPa68nUAxX114Zpqt7bryoO9wL4qXdgEnopbOp5WWLALhKEHoIEH7f7&key=AIzaSyAhn_dfU_ClHb7fJ90yyvuFg1jxrP1ONqI”],
+open_now: true,
+vicinty: "Kmutt Prachauthit 47"
 }
 ```
 #### fail
@@ -481,7 +443,7 @@ img_link: [ “https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&pho
 ### Delete favorite restaurant
 add data about restaurant from google map’s api
 #### URL
-`Delete /delete_res /`
+`Delete /delete_res`
 #### REQUEST BODY
 REQUEST BODY
 | Parameter | Type | Description |
